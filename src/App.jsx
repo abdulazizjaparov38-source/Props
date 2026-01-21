@@ -24,7 +24,7 @@ function App() {
 
   return (
     <>
-      {/* ===== HEADER ===== */}
+
       <header className="header">
         <h2 className="logo">
           Good<span>Deals</span>
@@ -41,7 +41,7 @@ function App() {
       </header>
 
       <main className="container">
-        {/* ===== HERO ===== */}
+
         <section className="hero">
           <div className="hero-text">
             <h1>
@@ -65,7 +65,7 @@ function App() {
           />
         </section>
 
-        {/* ===== PROJECTS ===== */}
+
         <section className="projects">
           <h2>
             Here Are a Few More Of Our <span>Project</span>
@@ -84,7 +84,7 @@ function App() {
           </div>
         </section>
 
-        {/* ===== CLIENT ===== */}
+
         <section className="client">
           <h2>
             What Our <span>Client Say</span>
@@ -106,7 +106,7 @@ function App() {
         </section>
       </main>
 
-      {/* ===== FOOTER ===== */}
+
       <footer className="footer">
         <div>
           <h3>LOGOIPSUM</h3>
